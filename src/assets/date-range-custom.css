@@ -1,0 +1,28 @@
+/* File: src/assets/date-range-custom.css (VERSI BENAR) */
+
+/* [PENTING] Memberi warna pada rentang di ANTARA tanggal awal dan akhir */
+.rdrDay:not(.rdrDayPassive) .rdrInRange {
+  @apply bg-teal-400 text-brand-dark-blue;
+}
+
+/* [PENTING] Memberi warna pada tanggal AWAL dan AKHIR (lingkaran solid) */
+.rdrDay.rdrStartEdge,
+.rdrDay.rdrEndEdge {
+  @apply bg-brand-teal text-white rounded-full;
+}
+
+/* Warna untuk hari ini (lingkaran outline abu-abu) */
+.rdrDayToday .rdrDayNumber span:after {
+  @apply bg-brand-dark-blue;
+}
+
+/* Menghilangkan border aneh pada preview range */
+.rdrDayStartPreview,
+.rdrDayEndPreview {
+  border: 0px solid !important;
+}
+
+/* Mengubah warna preview saat hover memilih rentang */
+.rdrDay:not(.rdrDayPassive) .rdrDayHovered {
+  @apply bg-teal-100;
+}
